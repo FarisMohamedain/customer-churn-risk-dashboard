@@ -108,7 +108,3 @@ Run the app:
 ```bash
 streamlit run app.py
 ```
-
-## Resume Bullet
-
-Built a customer churn risk dashboard using Python, Pandas, SQLite, Streamlit, and Plotly to identify high-risk customers, analyze churn drivers, estimate revenue at risk, and support retention decisions.
